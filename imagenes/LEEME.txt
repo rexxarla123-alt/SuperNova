@@ -1,0 +1,8 @@
+Coloca tus imágenes en esta carpeta usando estos nombres:
+nova-elite.jpg, og.jpg, promo-robux.jpg, promo-pagos.jpg, promo-sab.jpg, anuncio-importante.jpg
+Los recuadros de la web mostrarán automáticamente cada imagen cuando el archivo exista.
+nova-supreme.jpg y nova-legends.jpg
+
+IMAGEN PRINCIPAL DE INICIO:
+Guarda la imagen que quieras mostrar como imagen-inicio.jpg en esta carpeta.
+Ya no hay carrusel ni desplazamiento automático.
